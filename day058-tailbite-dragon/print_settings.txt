@@ -1,0 +1,59 @@
+Tailbite Dragon - Day 58 of 365
+===============================
+
+A print-in-place dragon that bites its own tail. Twelve linked parts
+(tail, ten body links and the head) come off the bed already joined, and
+every joint swings left and right. Flex it as a fidget, or wrap it round
+your wrist and press the open jaws onto the round knob on the tail tip to
+close it into a bracelet. Gold spines grow from the tail to the head,
+gold horns and amber eyes finish the face.
+
+Inspired by the articulated dragons that are among the most searched and
+printed designs right now: https://cults3d.com/en/search?q=articulated+dragon
+Our twist: it is a bracelet. The dragon's jaws are a snap clip that grips
+its own tail, so it closes into a loop (the old ouroboros idea).
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open tailbite_dragon_X2D.3mf. The dragon is one object, laid flat as an
+open ring in the middle of the plate, with colours set:
+  AMS slot 1  green  #2E7D4F -> body links, head and tail
+  AMS slot 2  gold   #D4A017 -> spines and horns
+  AMS slot 3  amber  #FF7A00 -> eyes
+PLA, 0.2 mm layers (0.16 mm gives slightly smoother joints), 3 walls,
+15% infill, NO supports, no brim. Keep the first layer clean and not
+squished: the joints have 0.45 mm gaps (0.64 mm on the sloped faces) and
+elephant's foot is the one thing that can fuse them. Every joint also has
+a 0.4 mm chamfer at the bed to help.
+The colour changes only start above 10 mm (spines, horns, eyes), so the
+body prints in one colour first. Tip: turn on "flush into infill".
+About 34 g plus purge and roughly 2.5 h (estimate, slice to confirm).
+Footprint about 103 x 101 mm, 17.6 mm tall.
+
+AFTER PRINTING
+Bend each joint gently left and right a few times until it swings freely.
+If one feels stuck, flex it harder: the first layer bond lets go with a
+small crack.
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Fits a 220 x 220 bed. Print tailbite_dragon_one_colour.stl in any colour.
+The colour files (dragon_body_green.stl, dragon_spines_gold.stl,
+dragon_eyes_amber.stl) share the same origin, so any multi-colour slicer
+can load them together as one object.
+
+WEARING IT
+----------
+Closed, the inside of the loop is about 187 mm round, which fits wrists
+up to about 17 cm. For bigger wrists scale it in X and Y only (keep Z at
+100%): 105% fits about 18 cm, 110% about 19 cm. To close it, line the
+tail knob up with the gap in the jaws and press until it snaps in. Pull
+the tail sideways out of the jaws to open it.
+PETG makes the jaw clip springier and longer lasting if you wear it a lot.
+
+KEY PARAMETERS (in the source model)
+pitch 18 (link spacing), joint_gap 0.45, body_h 10, neck_w 3.6,
+swing 46 degrees per joint, segments 10 (mm unless noted). STEP included
+to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
