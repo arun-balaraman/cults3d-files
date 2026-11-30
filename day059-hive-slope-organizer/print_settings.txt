@@ -1,0 +1,69 @@
+Hive Slope Organizer - Day 59 of 365
+====================================
+
+A modular honeycomb desk organiser. Each hex cell is a pot for pens,
+brushes, scissors, rulers or tools, and the cells come in three heights
+(tall 95, mid 70, low 45 mm) with tops that slope 20 degrees towards you,
+so the things at the back stay easy to see and grab. Every side of every
+cell has a dovetail groove. Push two cells side by side, drop a gold
+bowtie key into the pair of grooves and slide it down: the cells are
+locked together. Pull the key back up and the cell lifts out, so you can
+rebuild the hive whenever your desk changes.
+
+Inspired by the modular hex desk organisers that are some of the most
+printed designs right now: https://cults3d.com/en/search?q=hex+organizer
+Our twist: no glue, magnets or base tray. Sliding keys lock any cell to
+any side of any other cell, and the sloped tops step down so a full hive
+reads like a stadium.
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open hive_slope_organizer_X2D.3mf. The starter set is laid out on one
+plate as separate objects with colours set:
+  AMS slot 1  charcoal #34373E -> tall cell
+  AMS slot 2  teal     #1F7A8C -> mid cell
+  AMS slot 3  cream    #F2E8D5 -> low cell
+  AMS slot 4  gold     #D4A017 -> keys (3 on the plate)
+Each object is a single colour, so there is no purging inside a part.
+Tip: print by object or set the plate to print one colour at a time to
+cut filament changes.
+PLA or PETG, 0.2 mm layers, 3 walls, 15% infill, NO supports, no brim.
+Cells print upright, open end up. Keys print lying flat as shown.
+Starter set: about 98 cm3, roughly 120 g and about 6 h (estimate, slice
+to confirm).
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Everything fits a 220 x 220 bed. Print the cell STLs one at a time or
+together, in any colour you like:
+  cell_tall_charcoal.stl  56 x 50 x 104 mm
+  cell_mid_teal.stl       56 x 50 x 79 mm
+  cell_low_cream.stl      56 x 50 x 54 mm
+  key_gold.stl            8.4 x 30 x 3.6 mm (print several)
+
+HOW MANY TO PRINT
+-----------------
+Print as many cells as you like, in any mix. You need one key for every
+place two cells touch. A seven-cell flower (one centre and six around
+it, as in the photos) uses 2 tall, 3 mid and 2 low cells, 12 keys for a
+fully locked hive (6 is plenty for a desk), about 280 g.
+
+ASSEMBLY
+--------
+1. Stand two cells side by side with flat faces touching. The grooves on
+   the two faces line up into one bowtie-shaped channel.
+2. Drop a key into the channel from the top (the wide edges go into the
+   grooves) and slide it all the way down until it rests on the floor
+   step. It sits 2 to 32 mm up, hidden below the rim of even a low cell.
+3. Repeat for every pair you want locked.
+4. To move a cell, pull its keys up and out with your fingers or a pen.
+The key fit has 0.3 mm clearance per side. If keys are tight on your
+printer, scale key_gold.stl to 97% in X and Z only. If they are loose,
+print them at 103% in X.
+
+KEY PARAMETERS (in the source model)
+across_flats 50, wall 2.2, floor 2, key_clear 0.3, key_len 30,
+heights 95 / 70 / 45, slope 20 degrees (mm unless noted). STEP included
+to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
