@@ -1,0 +1,71 @@
+Plunge Spin Top - Day 60 of 365
+===============================
+
+A push-launch spinning top. A twisted helix rotor runs through a slotted
+nut in the plunger. Stand the launcher on the table with the top's tip
+down, push the orange plunger down hard and fast, and the helix turns
+that straight push into about 1.7 fast turns of the top. Lift the
+launcher straight up and the top keeps whirling on the table. Pull the
+plunger back up and load the top again.
+
+Inspired by the helix push spinners that keep going viral, e.g. the
+HelixCore spinner: https://blog.bambulab.com/yun-goo-the-man-behind-the-viral-helixcore-spinner/
+Our twist: the helix is a launcher, not the toy. It spins up a separate
+50 mm flywheel top that you lift off and let run on the table.
+
+PARTS
+  housing_white.stl   43 mm tube with a 64 mm finger flange, 78 mm tall
+  plunger_orange.stl  plunger with the helix nut and two bayonet keys
+  rotor_charcoal.stl  twisted helix rotor with a hex drive peg
+  top_purple.stl      50 mm flywheel top with a hex socket
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open plunge_spin_top_X2D.3mf. All four parts are on one plate in print
+orientation, each one colour:
+  AMS slot 1  white    #F0F0EC -> housing
+  AMS slot 2  orange   #FF7A00 -> plunger
+  AMS slot 3  charcoal #34373E -> helix rotor
+  AMS slot 4  purple   #6A3FB5 -> top
+Print by object to keep filament changes low.
+PLA, 0.16 mm layers (smoother helix), 3 walls, 15% infill (top: 40%
+infill for more spin weight), NO supports.
+Add a 5 mm brim to the helix rotor only: it is tall and stands on a
+small hex peg. Every other part sits flat with no brim.
+About 100 g and roughly 5 h for the set (estimate, slice to confirm).
+Housing prints upright, plunger prints knob up, top prints upside down
+(flat crown on the bed), rotor stands on its hex peg.
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Every part fits a 220 x 220 bed. Print the four STLs in any colours.
+
+ASSEMBLY (no glue, no tools)
+----------------------------
+1. Drop the helix rotor into the housing from the top, peg first. Its
+   cone sits in the cone in the housing floor and the hex peg sticks out
+   of the bottom.
+2. Look inside the housing rim: there are two grooves running down from
+   the top, a little to one side of the long windows. Line the plunger's
+   two keys up with those grooves and lower the plunger so the helix
+   slides into the nut slot (turn the rotor a little by its peg if it
+   does not drop straight in).
+3. When the keys reach the bottom of the grooves, turn the plunger
+   clockwise (seen from above) until the keys drop into the long windows.
+   The plunger is now locked in and can only slide up and down.
+4. Push the top's hex socket onto the peg.
+
+LAUNCHING
+---------
+Hold the flange with two fingers, tip of the top on a smooth table.
+Pull the plunger up, then push it down hard and fast in one stroke and
+lift the launcher straight up. The faster the push, the faster the spin.
+If the helix feels rough, run it up and down 20 times or rub a little
+dry PTFE or candle wax on it.
+
+KEY PARAMETERS (in the source model)
+travel 60, twist 720 degrees over the helix, nut_clear 0.45 per side,
+housing_id 35.2, housing_od 43, top_dia 50 (mm unless noted). STEP
+included to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
