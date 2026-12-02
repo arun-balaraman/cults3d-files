@@ -1,0 +1,64 @@
+Drop-Down Tree - Day 61 of 365
+==============================
+
+A Christmas tree that lives flat. Eight nested green rings and a gold
+star print as one flat disc, 94 mm across and 14 mm tall. Lift it by
+the star's loop and the rings drop down one under the other into a
+115 mm tree. Set it back down and it folds flat again. Hang it on the
+tree as a big ornament, from a window hook, or on the little red
+lamp-post stand that comes with it.
+
+PARTS
+  tree_rings_green.stl      8 nested rings, printed in place (green)
+  tree_star_gold.stl        star with hanging loop (gold), sits on top
+                            of the centre cone
+  drop_down_tree_one_colour.stl  rings + star as one file for
+                            single-colour printers
+  stand_arm_white.stl       lamp-post arm with hook, prints flat
+  stand_base_red.stl        130 mm round base with a slot for the arm
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open drop_down_tree_X2D.3mf. Everything is on one plate in print
+orientation:
+  AMS slot 1  green  #2E7D4F -> rings
+  AMS slot 2  gold   #D4A017 -> star (colour changes above 14 mm,
+                                only on the star, so very few swaps)
+  AMS slot 3  white  #F0F0EC -> stand arm
+  AMS slot 4  red    #C62828 -> stand base
+PLA, 0.2 mm layers, 3 walls, 15% infill, NO supports, NO brim.
+A clean, well-levelled first layer matters: the rings are separated by
+0.5 mm gaps and must not fuse together. Use the textured or smooth PEI
+plate and keep elephant-foot compensation on (0.15 mm).
+About 95 g and roughly 4.5 h for the plate (estimate, slice to
+confirm).
+
+After printing, hold the centre and gently twist each ring a little to
+free it, then lift by the loop. Every ring should drop and catch on the
+one above.
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Every part fits a 220 x 220 bed. Print drop_down_tree_one_colour.stl,
+the arm and the base, same settings as above. For a gold star on a
+single-colour printer, add a filament change (M600 / pause) at 14.2 mm.
+
+ASSEMBLY (no glue, no tools)
+----------------------------
+1. Push the arm's flat tab into the slot near the edge of the base, hook
+   pointing over the middle of the base. It is a snug press fit; a drop
+   of glue makes it permanent.
+2. Slide the star's loop over the end of the hook.
+3. The tree drops open and hangs just above the base. Lift it off and
+   lay it down to fold it flat for storage.
+
+SIZES
+  Folded flat 94 x 94 x 14 mm (star up to 49 mm)
+  Hanging tree about 115 mm tall
+  Stand 130 mm base, about 134 mm tall
+
+KEY PARAMETERS (in the source model)
+rings 8, base_radius 46, ring_step 4.3, ring_h 14, catch_lip 1.8,
+slide_gap 0.5 (mm unless noted). STEP included to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
