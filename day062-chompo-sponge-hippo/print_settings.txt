@@ -1,0 +1,54 @@
+Chompo Sponge Hippo - Day 62 of 365
+===================================
+
+A lavender hippo that chomps your kitchen sponge. Stand a standard
+sponge upright in its mouth: air reaches both faces, water runs out
+through five drain slots in the floor of the mouth and drips into a
+removable tray underneath. Lift the hippo out and tip the tray into
+the sink to empty it.
+
+Fits a standard 95 x 65 x 30 mm kitchen sponge (slot 104 x 34 mm,
+so thinner sponges and scrub pads fit too).
+
+PARTS
+  hippo_body_lavender.stl              main body
+  hippo_eyes_teeth_white.stl           eyes and two teeth
+  hippo_pupils_nostrils_charcoal.stl   pupils and nostrils
+  hippo_ears_pink.stl                  inner ears
+  chompo_hippo_one_colour.stl          the whole hippo as one file for
+                                       single-colour printers
+  drip_tray_white.stl                  drip tray with support ribs
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open chompo_sponge_hippo_X2D.3mf. Both parts are on one plate in
+print orientation with colours assigned:
+  AMS slot 1  lavender  #8E7CC3 -> hippo body
+  AMS slot 2  white     #F0F0EC -> eyes, teeth, drip tray
+  AMS slot 3  charcoal  #2B2B2B -> pupils, nostrils
+  AMS slot 4  pink      #F48FB1 -> inner ears
+The colour details sit in a few layer bands (nostrils/teeth around
+22-42 mm, eyes and ears 72-92 mm), so most layers print in one colour.
+PLA or PETG, 0.2 mm layers, 3 walls, 15% infill, NO supports, no brim.
+PETG is the better choice next to a sink. Tip: turn on "ironing" for
+the top of the mouth rim for a smoother finish.
+About 185 g and roughly 6.5 h for the plate (estimate, slice to
+confirm).
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Everything fits a 220 x 220 bed. Print chompo_hippo_one_colour.stl
+and drip_tray_white.stl with the same settings, and add the eyes with
+a marker if you like.
+
+ASSEMBLY
+--------
+No glue, no tools. Set the hippo into the tray so it rests on the
+ribs, then stand the sponge in its mouth, scrub side to the back.
+
+KEY PARAMETERS (in the source model)
+sponge_slot_x 34, sponge_slot_y 104, slot_floor 6, jaw_h 30,
+drain_slot 2.4 (mm). Change the slot sizes to fit your own sponge.
+STEP included to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
