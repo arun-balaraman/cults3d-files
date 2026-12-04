@@ -1,0 +1,50 @@
+Flapper Owl - Day 63 of 365
+===========================
+
+A finger puppet owl with wings that really flap. Slide it onto a
+fingertip and wave: both wings swing open on hinges, then fold back
+against the body. It prints in one go, fully assembled.
+
+How the hinges work: each wing has a ring at its back edge that
+turns on a 4 mm pin. The pin hangs from a rounded "shoulder" and
+there is a 0.6 mm gap all round, so the wing is captured but free
+to swing about 100 degrees out and back.
+
+Finger hole 19.5 mm across and 36 mm deep (fits most adult and
+teen fingers; kids can use two fingers or a pencil).
+Size: 42 x 46 mm, 58 mm tall, wings closed.
+
+PARTS (all in one print)
+  owl_body_wings_brown.stl   body, ear tufts, hinge pins and both wings
+  owl_face_belly_cream.stl   eye discs and belly
+  owl_pupils_charcoal.stl    pupils
+  owl_beak_feet_orange.stl   beak and feet
+  flapper_owl_one_colour.stl everything as one file for single-colour
+                             printers
+
+BAMBU LAB X2D + AMS (Bambu Studio)
+----------------------------------
+Open flapper_owl_X2D.3mf. One owl in print orientation, colours set:
+  AMS slot 1  brown    #8D6E63 -> body and wings
+  AMS slot 2  cream    #F3E5C8 -> eyes and belly
+  AMS slot 3  charcoal #2B2B2B -> pupils
+  AMS slot 4  orange   #F28C28 -> beak and feet
+PLA, 0.16 mm layers (cleaner hinges and face), 3 walls, 15% infill,
+NO supports, NO brim (a brim would glue the wings to the body).
+Prime tower on. About 30 g and roughly 2 h for one owl (estimate,
+slice to confirm). Copy the object a few times to make a set.
+
+After printing, hold the body and gently swing each wing open and
+closed a few times to free the hinge.
+
+SINGLE-COLOUR PRINTERS (e.g. Creality K1C)
+------------------------------------------
+Print flapper_owl_one_colour.stl with the same settings and paint
+the eyes and beak, or add filament changes at 31 mm (beak) and
+39 mm (pupils).
+
+KEY PARAMETERS (in the source model)
+finger_bore_d 19.5, hinge_gap 0.6, hinge_pin_d 4.0, wing_t 3.0
+(mm). Raise finger_bore_d for bigger fingers. STEP included to remix.
+
+Fresh design, not test printed yet. Please post a make if you try it!
